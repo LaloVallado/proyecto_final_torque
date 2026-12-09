@@ -1,0 +1,70 @@
+@media screen and (max-width: 768px) {
+  /* menú sándwich */
+  .menu {
+    height: 80px; 
+  }
+  .menu .icono_menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 52px;
+    height: 52px;
+    font-size: 24px;
+    background-color: var(--color_amarillo);
+    color: var(--color_negro);
+    cursor: pointer;
+  }
+  .caja_menu {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    padding: 10px 3% 20px 3%;
+    background-color: rgba(0, 0, 0, 0.92);
+  }
+  .lista_menu {
+    flex-direction: column;
+    gap: 0px;
+  }
+  .enlace_menu {
+    display: block;
+    padding: 14px 0;
+  }
+  .caja_telefono {
+    margin-top: 15px;
+  }
+  /* portada y títulos */
+  .portada {
+    height: 640px;
+  }
+  .titulo_portada {
+    font-size: 58px;
+    line-height: 66px;
+  }
+  .titulo_seccion {
+    font-size: 34px;
+    line-height: 42px;
+  }
+  /* columnas */
+  .beneficios {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .contenedor_nosotros,
+  .contenedor_garantia,
+  .cuadricula_precios,
+  .cuadricula_testimonios,
+  .cuadricula_contacto {
+    grid-template-columns: 1fr;
+  }
+  .cuadricula_galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .slide {
+    min-width: 49.2%;
+  }
+  .callbacks_container img {
+    height: 420px;
+  }
+}

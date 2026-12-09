@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TORQUE | Taller Mecánico</title>
+  <link rel="stylesheet" href="librerias/animate.css">
+  <link rel="stylesheet" href="librerias/fancybox.css">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="tablet.css">
+  <link rel="stylesheet" href="movil.css">
+  <script src="https://kit.fontawesome.com/d188054eba.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- CABECERA Y MENÚ -->
+  <header class="cabecera" id="inicio">
+    <nav class="ancho menu">
+      <a href="#inicio" class="logotipo">TOR<span class="amarillo">QUE</span></a>
+      <i id="iconomenu" class="fas fa-bars icono_menu"></i>
+      <div id="cajamenu" class="caja_menu">
+        <ul class="lista_menu">
+          <li><a href="#inicio" class="enlace_menu">Inicio</a></li>
+          <li><a href="#nosotros" class="enlace_menu">Nosotros</a></li>
+          <li><a href="#servicios" class="enlace_menu">Servicios</a></li>
+          <li><a href="#precios" class="enlace_menu">Precios</a></li>
+          <li><a href="#testimonios" class="enlace_menu">Testimonios</a></li>
+          <li><a href="#contacto" class="enlace_menu">Contacto</a></li>
+        </ul>
+        <div class="caja_telefono">
+          <span class="circulo_telefono"><i class="fa-solid fa-phone"></i></span>
+          <p>¿Necesitas ayuda?<br>+52 (999) 123-4567</p>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PORTADA -->
+    <section class="portada">
+      <div class="filtro_oscuro"></div>
+      <div class="ancho contenido_portada">
+        <p class="subtitulo wow animate__fadeInUp">Calidad. Experiencia. Responsabilidad</p>
+        <h1 class="titulo_portada wow animate__fadeInUp" data-wow-delay="0.3s">Reparamos con cuidado <span class="amarillo">tu auto</span></h1>
+        <div class="redes wow animate__fadeInUp" data-wow-delay="0.6s">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS: grid de 4 -->
+    <section class="beneficios">
+      <article class="beneficio">
+        <i class="fa-solid fa-gauge-high icono_beneficio"></i>
+        <h3>Mejor diagnóstico</h3>
+        <p>Revisamos tu auto con equipo moderno.</p>
+      </article>
+      <article class="beneficio">
+        <i class="fa-solid fa-screwdriver-wrench icono_beneficio"></i>
+        <h3>Mejores materiales</h3>
+        <p>Refacciones de calidad garantizada.</p>
+      </article>
+      <article class="beneficio">
+        <i class="fa-solid fa-user-gear icono_beneficio"></i>
+        <h3>Mejores profesionales</h3>
+        <p>Mecánicos con años de experiencia.</p>
+      </article>
+      <article class="beneficio">
+        <i class="fa-solid fa-tags icono_beneficio"></i>
+        <h3>Costos accesibles</h3>
+        <p>Precios claros desde el primer día.</p>
+      </article>
+    </section>
+
+    <!-- NOSOTROS: 2 fotos, botón play (círculo) y texto -->
+    <section class="nosotros" id="nosotros">
+      <div class="ancho contenedor_nosotros">
+        <div class="fotos_nosotros wow animate__fadeInUp">
+          <figure>
+            <img src="imagenes/nosotros_taller_2.jpg" alt="Mecánico trabajando en un auto">
+          </figure>
+          <figure class="foto_play">
+            <img src="imagenes/nosotros_mecanico_3.jpg" alt="Mecánico sonriendo">
+            <a href="#video" class="boton_play"><i class="fa-solid fa-play"></i></a>
+          </figure>
+        </div>
+        <article class="texto_nosotros wow animate__fadeInUp" data-wow-delay="0.3s">
+          <p class="subtitulo">Sobre nosotros</p>
+          <h2 class="titulo_seccion">Comprometidos con reparaciones y servicio de calidad</h2>
+          <p class="parrafo">Somos un taller mecánico con más de 14 años cuidando los autos de las familias de la ciudad. Cada reparación se hace con herramientas adecuadas y con la honestidad que tú esperas.</p>
+          <p class="parrafo">Te explicamos qué tiene tu auto, cuánto cuesta arreglarlo y cuánto tiempo tardamos, antes de tocar cualquier pieza.</p>
+          <ul class="lista">
+            <li><i class="fa-solid fa-check icono_check"></i> Diagnóstico claro y sin sorpresas</li>
+            <li><i class="fa-solid fa-check icono_check"></i> Refacciones originales y equivalentes</li>
+            <li><i class="fa-solid fa-check icono_check"></i> Garantía por escrito en cada trabajo</li>
+          </ul>
+          <a href="#cita" class="boton_amarillo">Agenda tu cita</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PARALLAX: Por qué elegirnos (requisito 20) -->
+    <section class="parallax parallax_elegirnos">
+      <div class="filtro_oscuro"></div>
+      <div class="ancho contenido_parallax">
+        <p class="subtitulo">Por qué elegirnos</p>
+        <h2 class="titulo_seccion texto_blanco">Tu mejor opción en mantenimiento técnico</h2>
+        <p class="texto_blanco">Combinamos experiencia, equipo moderno y trato cercano para que tu auto vuelva a la calle en las mejores condiciones.</p>
+        <div class="contadores">
+          <article class="contador wow animate__zoomIn">
+            <p class="numero_contador">14+</p>
+            <p class="texto_blanco">Años de experiencia</p>
+          </article>
+          <article class="contador wow animate__zoomIn" data-wow-delay="0.3s">
+            <p class="numero_contador">10k+</p>
+            <p class="texto_blanco">Clientes satisfechos</p>
+          </article>
+          <article class="contador wow animate__zoomIn" data-wow-delay="0.6s">
+            <p class="numero_contador">50k+</p>
+            <p class="texto_blanco">Autos reparados</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+
+
+    
+
+    <!-- SERVICIOS: carrusel de la librería (carousel.js) -->
+    <section class="servicios" id="servicios">
+      <div class="ancho">
+        <p class="subtitulo texto_centrado">Servicios</p>
+        <h2 class="titulo_seccion texto_centrado">Soluciones de servicio para tu automóvil</h2>
+      </div>
+      <div id="carousel" class="ancho">
+        <div id="slide-container">
+          <article class="slide" data-slideindex="0">
+            <i class="fa-solid fa-oil-can icono_servicio"></i>
+            <h3>Mantenimiento preventivo</h3>
+            <p>Cambio de aceite, filtros y revisión de niveles antes de que algo falle.</p>
+          </article>
+          <article class="slide" data-slideindex="1">
+            <i class="fa-solid fa-compact-disc icono_servicio"></i>
+            <h3>Frenos y balatas</h3>
+            <p>Cambio de balatas, rectificado de discos y líquido de frenos.</p>
+          </article>
+          <article class="slide" data-slideindex="2">
+            <i class="fa-solid fa-gears icono_servicio"></i>
+            <h3>Reparación de motor</h3>
+            <p>Afinación mayor, cambio de banda y reparación de fugas.</p>
+          </article>
+          <article class="slide" data-slideindex="3">
+            <i class="fa-solid fa-car-side icono_servicio"></i>
+            <h3>Suspensión y dirección</h3>
+            <p>Amortiguadores, alineación, balanceo y rótulas.</p>
+          </article>
+          <article class="slide" data-slideindex="4">
+            <i class="fa-solid fa-spray-can-sparkles icono_servicio"></i>
+            <h3>Carrocería y pintura</h3>
+            <p>Hojalatería, pintura completa, pulido y encerado.</p>
+          </article>
+          <article class="slide" data-slideindex="5">
+            <i class="fa-solid fa-microchip icono_servicio"></i>
+            <h3>Diagnóstico electrónico</h3>
+            <p>Lectura de códigos, sensores y reporte por escrito.</p>
+          </article>
+        </div>
+        <div class="slide-buttons">
+          <div id="back-button" class="arrow"><i class="fa-solid fa-chevron-left"></i></div>
+          <div id="forward-button" class="arrow"><i class="fa-solid fa-chevron-right"></i></div>
+        </div>
+        <div class="slide-indicators">
+          <div class="slide-indicator active"></div>
+          <div class="slide-indicator"></div>
+          <div class="slide-indicator"></div>
+          <div class="slide-indicator"></div>
+          <div class="slide-indicator"></div>
+          <div class="slide-indicator"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NUESTRO TALLER: slider de fotos con flechas y texto (ResponsiveSlides) -->
+    <section class="taller">
+      <div class="ancho">
+        <p class="subtitulo texto_centrado">Nuestro taller</p>
+        <h2 class="titulo_seccion texto_centrado">Así trabajamos todos los días</h2>
+        <div class="callbacks_container">
+          <ul class="rslides" id="slider">
+            <li>
+              <figure>
+                <img src="imagenes/slide_diagnostico_7.jpg" alt="Diagnóstico de un auto en el taller">
+              </figure>
+              <p class="caption">Diagnóstico por computadora</p>
+            </li>
+            <li>
+              <figure>
+                <img src="imagenes/slide_frenos_8.jpg" alt="Disco de freno de un auto">
+              </figure>
+              <p class="caption">Frenos y suspensión</p>
+            </li>
+            <li>
+              <figure>
+                <img src="imagenes/slide_motor_9.jpg" alt="Mecánico reparando un motor">
+              </figure>
+              <p class="caption">Reparación de motor</p>
+            </li>
+            <li>
+              <figure>
+                <img src="imagenes/slide_pintura_10.jpg" alt="Mecánico trabajando en la carrocería">
+              </figure>
+              <p class="caption">Carrocería y pintura</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GARANTÍA: texto y video responsivo -->
+    <section class="garantia" id="video">
+      <div class="ancho contenedor_garantia">
+        <article class="wow animate__fadeInUp">
+          <p class="subtitulo">Garantía</p>
+          <h2 class="titulo_seccion texto_blanco">100% de garantía en tu reparación</h2>
+          <p>Si algo no queda como lo acordamos, lo corregimos sin costo. Mira cómo se trabaja dentro de nuestro taller.</p>
+        </article>
+        <figure class="wow animate__fadeInUp" data-wow-delay="0.3s">
+          <video controls poster="imagenes/poster_video_22.jpeg">
+            <source src="imagenes/video_taller_21.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <!-- GALERÍA: Fancybox, filtro gris y capa con hover -->
+    <section class="galeria" id="galeria">
+      <div class="ancho">
+        <p class="subtitulo texto_centrado">Galería</p>
+        <h2 class="titulo_seccion texto_centrado">Nuestros trabajos</h2>
+        <div class="cuadricula_galeria">
+          <a href="imagenes/galeria_llantas_11.jpg" data-fancybox="galeria" data-caption="Cambio y balanceo de llantas" class="item_galeria wow animate__fadeInUp">
+            <figure>
+              <img src="imagenes/galeria_llantas_11.jpg" alt="Cambio de llantas">
+            </figure>
+            <span class="capa_galeria"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </a>
+          <a href="imagenes/galeria_aceite_12.jpg" data-fancybox="galeria" data-caption="Cambio de aceite y filtros" class="item_galeria wow animate__fadeInUp" data-wow-delay="0.2s">
+            <figure>
+              <img src="imagenes/galeria_aceite_12.jpg" alt="Cambio de aceite">
+            </figure>
+            <span class="capa_galeria"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </a>
+          <a href="imagenes/galeria_motor_13.jpg" data-fancybox="galeria" data-caption="Revisión interna de motor" class="item_galeria wow animate__fadeInUp" data-wow-delay="0.4s">
+            <figure>
+              <img src="imagenes/galeria_motor_13.jpg" alt="Motor de un auto">
+            </figure>
+            <span class="capa_galeria"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </a>
+          <a href="imagenes/galeria_frenos_14.jpg" data-fancybox="galeria" data-caption="Sistema de frenos" class="item_galeria wow animate__fadeInUp">
+            <figure>
+              <img src="imagenes/galeria_frenos_14.jpg" alt="Frenos de un auto">
+            </figure>
+            <span class="capa_galeria"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </a>
+          <a href="imagenes/galeria_carroceria_15.jpg" data-fancybox="galeria" data-caption="Trabajo de carrocería" class="item_galeria wow animate__fadeInUp" data-wow-delay="0.2s">
+            <figure>
+              <img src="imagenes/galeria_carroceria_15.jpg" alt="Reparación de carrocería">
+            </figure>
+            <span class="capa_galeria"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </a>
+          <a href="imagenes/galeria_herramientas_16.jpg" data-fancybox="galeria" data-caption="Herramienta profesional" class="item_galeria wow animate__fadeInUp" data-wow-delay="0.4s">
+            <figure>
+              <img src="imagenes/galeria_herramientas_16.jpg" alt="Herramientas del taller">
+            </figure>
+            <span class="capa_galeria"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRECIOS: 3 paquetes sobre parallax -->
+    <section class="parallax precios" id="precios">
+      <div class="filtro_oscuro"></div>
+      <div class="ancho contenido_parallax">
+        <p class="subtitulo">Precios</p>
+        <h2 class="titulo_seccion texto_blanco">Paquetes de servicio</h2>
+        <div class="cuadricula_precios">
+          <article class="paquete wow animate__zoomIn">
+            <h3>Paquete Básico</h3>
+            <p class="precio">$499</p>
+            <p>Cambio de aceite</p>
+            <p>Revisión de frenos</p>
+            <p>Nivel de líquidos</p>
+            <a href="#cita" class="boton_amarillo">Elegir</a>
+          </article>
+          <article class="paquete wow animate__zoomIn" data-wow-delay="0.3s">
+            <h3>Paquete Estándar</h3>
+            <p class="precio">$899</p>
+            <p>Todo lo del Básico</p>
+            <p>Cambio de filtros</p>
+            <p>Alineación y balanceo</p>
+            <a href="#cita" class="boton_amarillo">Elegir</a>
+          </article>
+          <article class="paquete wow animate__zoomIn" data-wow-delay="0.6s">
+            <h3>Paquete Premium</h3>
+            <p class="precio">$1,499</p>
+            <p>Todo lo del Estándar</p>
+            <p>Diagnóstico electrónico</p>
+            <p>Afinación y lavado de motor</p>
+            <a href="#cita" class="boton_amarillo">Elegir</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonios" id="testimonios">
+      <div class="ancho">
+        <p class="subtitulo texto_centrado">Testimonios</p>
+        <h2 class="titulo_seccion texto_centrado">Lo que dicen nuestros clientes</h2>
+        <div class="cuadricula_testimonios">
+          <article class="testimonio wow animate__fadeInUp">
+            <figure>
+              <img src="imagenes/cliente_1_17.jpg" alt="Clientes con el mecánico">
+            </figure>
+            <p>Llevé mi auto con un ruido extraño y me explicaron todo con calma. Quedó perfecto y el precio fue el acordado.</p>
+            <h3>Laura Méndez</h3>
+          </article>
+          <article class="testimonio wow animate__fadeInUp" data-wow-delay="0.3s">
+            <figure>
+              <img src="imagenes/cliente_2_18.jpeg" alt="Cliente y mecánico dándose la mano">
+            </figure>
+            <p>Llevo tres años con mi flotilla aquí. Siempre cumplen con los tiempos y avisan antes de cambiar cualquier pieza.</p>
+            <h3>Marco Pech</h3>
+          </article>
+          <article class="testimonio wow animate__fadeInUp" data-wow-delay="0.6s">
+            <figure>
+              <img src="imagenes/cliente_3_19.jpeg" alt="Mecánico mostrando un diagnóstico">
+            </figure>
+            <p>Me mostraron en la computadora qué fallaba y cuánto costaba arreglarlo. Eso me dio mucha confianza.</p>
+            <h3>Carlos Canul</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS: acordeón jQuery -->
+    <section class="preguntas">
+      <div class="ancho">
+        <p class="subtitulo texto_centrado">Preguntas frecuentes</p>
+        <h2 class="titulo_seccion texto_centrado">Resolvemos tus dudas</h2>
+        <div class="acordeon">
+          <div class="acordeon_titulo">
+            <h3>¿Cada cuánto debo cambiar el aceite?</h3>
+            <i class="fa-solid fa-chevron-down icono_acordeon"></i>
+          </div>
+          <article class="acordeon_contenido">
+            <p>Depende del tipo de aceite y de tu forma de manejar. En general se recomienda cambiarlo cada 5,000 a 10,000 kilómetros.</p>
+          </article>
+          <div class="acordeon_titulo">
+            <h3>¿Cuánto tarda un diagnóstico?</h3>
+            <i class="fa-solid fa-chevron-down icono_acordeon"></i>
+          </div>
+          <article class="acordeon_contenido">
+            <p>Un diagnóstico básico toma alrededor de una hora. Si la falla es más compleja te avisamos el tiempo estimado antes de continuar.</p>
+          </article>
+          <div class="acordeon_titulo">
+            <h3>¿Dan garantía por las reparaciones?</h3>
+            <i class="fa-solid fa-chevron-down icono_acordeon"></i>
+          </div>
+          <article class="acordeon_contenido">
+            <p>Sí. Todos los trabajos incluyen garantía por escrito. Si algo no queda como lo acordamos, lo corregimos sin costo.</p>
+          </article>
+          <div class="acordeon_titulo">
+            <h3>¿Necesito cita para llevar mi auto?</h3>
+            <i class="fa-solid fa-chevron-down icono_acordeon"></i>
+          </div>
+          <article class="acordeon_contenido">
+            <p>No es obligatoria, pero con cita te atendemos más rápido. Puedes agendarla en el formulario de esta página.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CITA: formulario con validación (funciones.js) -->
+    <section class="cita" id="cita">
+      <div class="ancho">
+        <p class="subtitulo texto_centrado">Reservaciones</p>
+        <h2 class="titulo_seccion texto_blanco texto_centrado">Agenda tu cita</h2>
+        <form id="formulario_cita" class="formulario" action="gracias.html" method="get">
+          <input type="text" id="nombre" name="nombre" placeholder="Nombre completo" maxlength="40">
+          <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" title="Debe contener 10 dígitos" placeholder="Teléfono (10 dígitos)">
+          <input type="email" id="correo" name="correo" placeholder="Correo electrónico">
+          <select id="servicio" name="servicio">
+            <option value="">Elige un servicio</option>
+            <option value="mantenimiento">Mantenimiento preventivo</option>
+            <option value="frenos">Frenos y balatas</option>
+            <option value="motor">Reparación de motor</option>
+            <option value="suspension">Suspensión y dirección</option>
+            <option value="pintura">Carrocería y pintura</option>
+            <option value="diagnostico">Diagnóstico electrónico</option>
+          </select>
+          <input type="date" id="fecha" name="fecha">
+          <button type="button" id="boton_validar" class="boton_amarillo">Agendar cita</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="contacto">
+      <div class="ancho texto_centrado">
+        <p class="subtitulo">Dirección</p>
+        <h2 class="titulo_seccion texto_blanco">Contacto</h2>
+        <div class="cuadricula_contacto">
+          <article>
+            <h3>Ubicación</h3>
+            <p>Calle 60 #123, Centro, Mérida, Yucatán</p>
+          </article>
+          <article>
+            <h3>Horario</h3>
+            <p>Lunes - Viernes 8AM - 6PM</p>
+            <p>Sábado - Domingo 9AM - 5PM</p>
+          </article>
+          <article>
+            <h3>Teléfono y correo</h3>
+            <p>+52 (999) 123-4567</p>
+            <p>info@torque.com</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE -->
+  <footer class="pie">
+    <p>© 2026 TORQUE Taller Mecánico. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- BOTÓN SUBIR -->
+  <a href="#inicio" id="flecha_subir" class="flecha_subir"><i class="fa-solid fa-arrow-up"></i></a>
+
+  <!-- MODAL -->
+  <section id="modal" class="fondomodal">
+    <div class="contenidomodal">
+      <div class="alineacion_cerrar">
+        <i id="cerrar_modal" class="cerrarmodal fas fa-times-circle"></i>
+      </div>
+      <h2>PROMOCIÓN DEL MES</h2>
+      <figure>
+        <img src="imagenes/promocion_modal_20.jpeg" alt="Promoción de diagnóstico gratis">
+      </figure>
+      <p>Agenda esta semana y recibe el diagnóstico de tu auto sin costo.</p>
+      <a href="#cita" class="boton_amarillo enlace_modal">Quiero mi diagnóstico</a>
+    </div>
+  </section>
+
+  <script src="librerias/jquery-3.7.1.js"></script>
+  <script src="librerias/wow.min.js"></script>
+  <script src="librerias/responsiveslides.min.js"></script>
+  <script src="librerias/fancybox_min.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/funciones.js"></script>
+</body>
+</html>
